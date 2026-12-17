@@ -1,6 +1,6 @@
 """Compare the baseline forecasts on each market.
 
-    python -m asean_risk.compare_baselines                 # jkse, sti, klci, 5-day horizon
+    python -m asean_risk.compare_baselines                 # all six markets, 5-day horizon
     python -m asean_risk.compare_baselines --horizon 1
     python -m asean_risk.compare_baselines jkse --start 2015-01-01
 
@@ -18,8 +18,9 @@ import pandas as pd
 from .baselines import ewma_variance, historical_variance
 from .data import DataUnavailable, load_market
 from .evaluate import compare_models
+from .markets import MARKETS
 
-DEFAULT_MARKETS = ["jkse", "sti", "klci"]
+DEFAULT_MARKETS = list(MARKETS)
 
 
 def baseline_forecasts(returns: pd.Series) -> dict[str, pd.Series]:

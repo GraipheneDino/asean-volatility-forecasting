@@ -6,7 +6,9 @@ Typical use:
     df = load_market("jkse")          # columns: open, high, low, close, volume, log_return
 
 Where the data comes from, in order:
-  1. data/manual/<key>.csv, if you saved one (always wins, so you can override Yahoo)
+  1. hand-downloaded files: data/manual/<key>.csv, or several pieces named
+     <key>_<anything>.csv (e.g. vnindex_2000-2021.csv, vnindex_2021-2026.csv),
+     which are merged. They always win, so you can also override Yahoo.
   2. data/raw/<key>.csv, the cached Yahoo download
   3. a fresh Yahoo Finance download, which is then cached in data/raw/
 
@@ -37,6 +39,10 @@ COLUMNS = PRICE_COLS + ["volume"]
 # These rows are reported, never deleted: real crashes must stay in the data.
 EXTREME_RETURN = 0.15
 
+# Longest normal break between trading days, in calendar days. Indonesia's Eid
+# closure in 2018 was 12; anything much longer means missing data.
+MAX_HOLIDAY_GAP = 16
+
 
 class DataUnavailable(RuntimeError):
     """Raised when no usable price history can be found for a market."""
@@ -54,10 +60,13 @@ class CleaningReport:
     rows_out: int = 0
     no_range_rows: int = 0
     extreme_returns: list[tuple[str, float]] = field(default_factory=list)
+    largest_gap_days: int = 0
+    largest_gap_after: str = ""
 
     def summary(self) -> str:
         lines = [
             f"rows in: {self.rows_in}, rows out: {self.rows_out}",
+            f"  longest gap between trading days: {self.largest_gap_days} days (after {self.largest_gap_after})",
             f"  removed duplicate dates:        {self.duplicate_dates}",
             f"  removed missing/<=0 prices:     {self.missing_or_nonpositive}",
             f"  removed high/low inconsistent:  {self.inconsistent_ohlc}",
@@ -67,7 +76,12 @@ class CleaningReport:
         if self.extreme_returns:
             shown = ", ".join(f"{d} ({r:+.1%})" for d, r in self.extreme_returns[:5])
             more = "" if len(self.extreme_returns) <= 5 else f" and {len(self.extreme_returns) - 5} more"
-            lines.append(f"  check by hand, |return| > {EXTREME_RETURN:.0%}: {shown}{more}")
+            lines.append(f"  check by hand, |log return| > {EXTREME_RETURN}: {shown}{more}")
+        if self.largest_gap_days > MAX_HOLIDAY_GAP:
+            lines.append(
+                f"  WARNING: a {self.largest_gap_days}-day gap after {self.largest_gap_after} is longer than "
+                f"any holiday. Is a piece of a hand-downloaded file missing?"
+            )
         return "\n".join(lines)
 
 
@@ -200,6 +214,12 @@ def clean_prices(df: pd.DataFrame) -> tuple[pd.DataFrame, CleaningReport]:
     df["log_return"] = np.log(df["close"] / df["close"].shift(1))
     df = df.iloc[1:]
 
+    gaps = df.index.to_series().diff().dt.days
+    if gaps.notna().any():
+        after = gaps.idxmax()
+        rep.largest_gap_days = int(gaps.max())
+        rep.largest_gap_after = df.index[df.index.get_loc(after) - 1].date().isoformat()
+
     rep.no_range_rows = int((df["high"] == df["low"]).sum())
     extreme = df.loc[df["log_return"].abs() > EXTREME_RETURN, "log_return"]
     rep.extreme_returns = [(d.date().isoformat(), float(np.expm1(r))) for d, r in extreme.items()]
@@ -208,6 +228,11 @@ def clean_prices(df: pd.DataFrame) -> tuple[pd.DataFrame, CleaningReport]:
 
 
 # ---------------------------------------------------------------- public API
+
+
+def manual_files(key: str) -> list[Path]:
+    """Hand-downloaded files for a market: <key>.csv plus any <key>_*.csv pieces."""
+    return sorted(MANUAL_DIR.glob(f"{key}.csv")) + sorted(MANUAL_DIR.glob(f"{key}_*.csv"))
 
 
 def load_market(
@@ -223,11 +248,13 @@ def load_market(
     The clean result is also saved to data/processed/<key>.csv.
     """
     market = get_market(key)
-    manual = MANUAL_DIR / f"{market.key}.csv"
+    manual = manual_files(market.key)
     cached = RAW_DIR / f"{market.key}.csv"
 
-    if manual.exists():
-        raw, source = read_manual_csv(manual), f"manual file {manual.name}"
+    if manual:
+        # Overlapping dates between pieces are fine: clean_prices() keeps one row per date.
+        raw = pd.concat([read_manual_csv(p) for p in manual])
+        source = "manual file" + ("s " if len(manual) > 1 else " ") + ", ".join(p.name for p in manual)
     elif cached.exists() and not refresh:
         raw, source = pd.read_csv(cached, index_col="date", parse_dates=True), f"cache {cached.name}"
     else:
@@ -240,6 +267,8 @@ def load_market(
     # Sort first: hand-downloaded files are often newest-first, and pandas
     # can only cut a date window out of a sorted index.
     raw = raw.sort_index()
+    # Leave out today, whatever the source: a day still trading has an unfinished high/low.
+    raw = raw[raw.index < pd.Timestamp(date.today())]
     raw = raw.loc[start:end] if end else raw.loc[start:]
     if raw.empty:
         raise DataUnavailable(f"{market.name}: no rows between {start} and {end or 'today'} in {source}.")

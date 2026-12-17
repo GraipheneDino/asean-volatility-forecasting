@@ -12,7 +12,16 @@ A file here is always used in place of Yahoo, so you can also put `jkse.csv`, `s
 
 ## Where to get them
 
-**Investing.com** is the easiest source: open the index's *Historical Data* page, set the time frame to *Daily*, choose the widest date range it allows, and click *Download*. You need a free account. Save the file exactly as downloaded, then rename it. Some ranges are capped, so you may need to download several pieces and paste them into one file (order and duplicates don't matter: the loader sorts the rows and removes duplicate dates).
+**Investing.com** is the easiest source (free account needed): open the index's *Historical Data* page, set the time frame to *Daily*, set the date range, and click *Download*.
+
+Each download stops at about **5,000 rows (roughly 20 years)**, so a full history needs two pieces. Save them without editing, named `<key>_<anything>.csv`; the loader merges every piece, sorts the rows and removes duplicate dates. For example:
+
+| Piece | Date range to set | Save as |
+|---|---|---|
+| 1 | 01/01/2000 → whatever date the download ends on | `vnindex_part1.csv` |
+| 2 | that end date → today | `vnindex_part2.csv` |
+
+Overlapping a day between pieces is fine. If a hole is left between them, the cleaning report prints a WARNING with the gap's length and date.
 
 The exchanges' own websites are another option, and are the better source to cite in your paper if they offer downloads.
 

@@ -135,6 +135,47 @@ def test_load_market_with_newest_first_manual_file(tmp_path, monkeypatch):
     assert (tmp_path / "processed" / "set.csv").exists()
 
 
+def test_manual_pieces_are_merged_and_gaps_reported(tmp_path, monkeypatch):
+    import asean_risk.data as data
+
+    manual = tmp_path / "manual"
+    manual.mkdir()
+    header = '"Date","Price","Open","High","Low","Vol.","Change %"\n'
+    (manual / "vnindex_old.csv").write_text(header +  # newest first, like Investing.com
+        '"01/04/2021","101","100","102","99","1M","0%"\n'
+        '"01/03/2021","100","99","101","98","1M","0%"\n', encoding="utf-8")
+    (manual / "vnindex_new.csv").write_text(header +  # overlaps on 01/04, then a 3-month hole
+        '"04/05/2021","104","103","105","102","1M","0%"\n'
+        '"01/04/2021","101","100","102","99","1M","0%"\n', encoding="utf-8")
+    monkeypatch.setattr(data, "MANUAL_DIR", manual)
+    monkeypatch.setattr(data, "PROCESSED_DIR", tmp_path / "processed")
+
+    assert [p.name for p in data.manual_files("vnindex")] == ["vnindex_new.csv", "vnindex_old.csv"]
+    raw = pd.concat([data.read_manual_csv(p) for p in data.manual_files("vnindex")])
+    df, rep = data.clean_prices(raw)
+    assert rep.duplicate_dates == 1
+    assert list(df.index.strftime("%Y-%m-%d")) == ["2021-01-04", "2021-04-05"]
+    assert rep.largest_gap_days == 91 and rep.largest_gap_after == "2021-01-04"
+    assert "WARNING" in rep.summary()
+
+
+def test_load_market_drops_today(tmp_path, monkeypatch):
+    import asean_risk.data as data
+
+    today = pd.Timestamp.today().normalize()
+    days = [today - pd.Timedelta(days=2), today - pd.Timedelta(days=1), today]
+    manual = tmp_path / "manual"
+    manual.mkdir()
+    rows = "\n".join(f"{d:%Y-%m-%d},100,{101 + i},99,{100 + i}" for i, d in enumerate(days))
+    (manual / "psei.csv").write_text("date,open,high,low,close\n" + rows + "\n", encoding="utf-8")
+    monkeypatch.setattr(data, "MANUAL_DIR", manual)
+    monkeypatch.setattr(data, "PROCESSED_DIR", tmp_path / "processed")
+
+    df = data.load_market("psei")
+    assert today not in df.index
+    assert df.index[-1] == days[1]
+
+
 def test_day_first_dates_are_rejected(tmp_path):
     path = tmp_path / "vnindex.csv"
     path.write_text("Date,Open,High,Low,Close\n15/03/2024,1,1,1,1\n", encoding="utf-8")
