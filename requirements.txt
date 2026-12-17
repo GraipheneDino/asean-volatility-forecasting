@@ -1,0 +1,22 @@
+# Data
+numpy>=1.26
+pandas>=2.1
+yfinance>=0.2.50
+
+# Models (used from week 2 onward)
+scipy>=1.11
+statsmodels>=0.14
+arch>=7.0
+scikit-learn>=1.4
+lightgbm>=4.3
+
+# Charts, notebooks, dashboard
+matplotlib>=3.8
+jupyter>=1.0
+streamlit>=1.35
+
+# Tests
+pytest>=8.0
+
+# Optional, for the LSTM in week 4 (large download, install only when needed):
+# torch
