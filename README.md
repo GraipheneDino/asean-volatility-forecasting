@@ -60,6 +60,22 @@ Today's unfinished trading day is left out of downloads, so a half-day high/low 
 - Yahoo has no volume for many STI days; volume is not used by the models.
 - Returns across holidays (e.g. Indonesia's week-long Eid closures) cover several days, not one.
 
+## Baseline forecasts
+
+Two simple models every later model has to beat, in [asean_risk/baselines.py](asean_risk/baselines.py):
+
+- **Historical**: σ²ₜ₊₁ = average of the last *n* squared returns (n = 21, 63, 252 trading days).
+- **EWMA** (RiskMetrics): σ²ₜ₊₁ = λσ²ₜ + (1−λ)rₜ², with λ = 0.94.
+
+**Timing rule:** a forecast stored at date *t* uses returns up to day *t* only and predicts day *t*+1. Tests check that changing future returns never moves a past forecast.
+
+Forecasts are scored in [asean_risk/evaluate.py](asean_risk/evaluate.py) against the realised variance of the next *h* days (sum of squared returns), with two loss functions that rank models correctly even with a noisy target (Patton, 2011): **MSE** and **QLIKE**. Every model is scored on the same dates.
+
+```bash
+python -m asean_risk.compare_baselines               # 5-day horizon, all three markets
+python -m asean_risk.compare_baselines --horizon 1
+```
+
 ## Tests
 
 ```bash
@@ -73,10 +89,13 @@ asean_risk/        project code
   markets.py       the six indices and their tickers
   data.py          download, read manual CSVs, clean, compute returns
   download.py      command-line downloader
+  baselines.py     historical and EWMA volatility forecasts
+  evaluate.py      realised-variance target, MSE and QLIKE
+  compare_baselines.py  scores the baselines on each market
 data/
   raw/             cached Yahoo downloads (not committed)
   manual/          hand-downloaded CSVs + instructions
   processed/       clean data used by the models (not committed)
 notebooks/         exploration and charts
-tests/             tests for the data code
+tests/             tests for the data, baseline and evaluation code
 ```
