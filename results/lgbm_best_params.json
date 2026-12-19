@@ -1,0 +1,5 @@
+{
+  "num_leaves": 7,
+  "n_estimators": 200,
+  "min_child_samples": 50
+}

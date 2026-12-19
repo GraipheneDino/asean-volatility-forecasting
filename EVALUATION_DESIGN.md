@@ -88,4 +88,4 @@ Every model needs **750 trading days (about 3 years)** of history before its fir
 
 ## Changes
 
-*None yet.*
+- **19 Dec 2026, after the first results:** no change to data, models, settings, periods or tests. Reporting only: in the GARCH parameter table, the long-run volatility and half-life are left blank when persistence is at least 0.999, because an integrated process has no long-run level (Vietnam's full-sample GJR-GARCH-t estimate gave a meaningless 146%).

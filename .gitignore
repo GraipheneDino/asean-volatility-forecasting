@@ -13,3 +13,8 @@ data/manual/*.csv
 # Personal application plan: kept on disk, not in the (possibly public) repo
 NUS_Project_Plan.md
 TODO.md
+
+# Model outputs with daily returns (enough to rebuild prices): re-create with
+# python -m asean_risk.experiments
+results/forecasts/
+results/cache/

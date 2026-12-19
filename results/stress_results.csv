@@ -1,0 +1,341 @@
+event,market,model,dQLIKE,n
+GFC 2008-09 (validation period),jkse,hist_21,-0.04711395749295466,135
+GFC 2008-09 (validation period),jkse,hist_63,0.4037627594615394,135
+GFC 2008-09 (validation period),jkse,hist_252,0.4566691857988632,135
+GFC 2008-09 (validation period),jkse,ewma,0.0,135
+GFC 2008-09 (validation period),jkse,garch_n,0.18710743838221244,135
+GFC 2008-09 (validation period),jkse,garch_t,0.11501833157952568,135
+GFC 2008-09 (validation period),jkse,gjr_n,0.5132528049002003,135
+GFC 2008-09 (validation period),jkse,gjr_t,0.4874511376640349,135
+GFC 2008-09 (validation period),jkse,har,0.15040561346781356,135
+GFC 2008-09 (validation period),jkse,lgbm,0.38406615583047543,135
+GFC 2008-09 (validation period),sti,hist_21,0.0035783059761858027,143
+GFC 2008-09 (validation period),sti,hist_63,0.2938320431073036,143
+GFC 2008-09 (validation period),sti,hist_252,0.4498353075634993,143
+GFC 2008-09 (validation period),sti,ewma,0.0,143
+GFC 2008-09 (validation period),sti,garch_n,-0.055352116748377256,143
+GFC 2008-09 (validation period),sti,garch_t,-0.03315311685078903,143
+GFC 2008-09 (validation period),sti,gjr_n,-0.08354165842163308,143
+GFC 2008-09 (validation period),sti,gjr_t,-0.0637672478125122,143
+GFC 2008-09 (validation period),sti,har,0.26833904171335377,143
+GFC 2008-09 (validation period),sti,lgbm,0.3649531781788502,143
+GFC 2008-09 (validation period),klci,hist_21,0.012485752304714826,138
+GFC 2008-09 (validation period),klci,hist_63,0.08509357570582665,138
+GFC 2008-09 (validation period),klci,hist_252,0.05600313593708295,138
+GFC 2008-09 (validation period),klci,ewma,0.0,138
+GFC 2008-09 (validation period),klci,garch_n,-0.014735095884445215,138
+GFC 2008-09 (validation period),klci,garch_t,-0.011133390356997896,138
+GFC 2008-09 (validation period),klci,gjr_n,-0.024955799309927418,138
+GFC 2008-09 (validation period),klci,gjr_t,-0.021733055477438423,138
+GFC 2008-09 (validation period),klci,har,-0.044388596886807186,138
+GFC 2008-09 (validation period),klci,lgbm,-0.076521593485535,138
+GFC 2008-09 (validation period),set,hist_21,-0.044912982002587754,145
+GFC 2008-09 (validation period),set,hist_63,0.2479686381189321,145
+GFC 2008-09 (validation period),set,hist_252,0.7746553869111539,145
+GFC 2008-09 (validation period),set,ewma,0.0,145
+GFC 2008-09 (validation period),set,garch_n,0.19770160136604709,145
+GFC 2008-09 (validation period),set,garch_t,-0.0010402379238829695,145
+GFC 2008-09 (validation period),set,gjr_n,0.06963170048643441,145
+GFC 2008-09 (validation period),set,gjr_t,-0.03050992259231844,145
+GFC 2008-09 (validation period),set,har,0.26375866604278464,145
+GFC 2008-09 (validation period),set,lgbm,0.13212366235534034,145
+GFC 2008-09 (validation period),vnindex,hist_21,0.024742065314169892,144
+GFC 2008-09 (validation period),vnindex,hist_63,0.10832154548041206,144
+GFC 2008-09 (validation period),vnindex,hist_252,0.1232039006096457,144
+GFC 2008-09 (validation period),vnindex,ewma,0.0,144
+GFC 2008-09 (validation period),vnindex,garch_n,0.006883584749446392,144
+GFC 2008-09 (validation period),vnindex,garch_t,0.010483983340728642,144
+GFC 2008-09 (validation period),vnindex,gjr_n,0.007597322387412397,144
+GFC 2008-09 (validation period),vnindex,gjr_t,0.008298606157877586,144
+GFC 2008-09 (validation period),vnindex,har,-0.04082725271453125,144
+GFC 2008-09 (validation period),vnindex,lgbm,-0.00035577029724276343,144
+Taper tantrum 2013,jkse,hist_21,0.14356128340558083,88
+Taper tantrum 2013,jkse,hist_63,0.19477986136637604,88
+Taper tantrum 2013,jkse,hist_252,1.2053162666073431,88
+Taper tantrum 2013,jkse,ewma,0.0,88
+Taper tantrum 2013,jkse,garch_n,-0.055279304104797866,88
+Taper tantrum 2013,jkse,garch_t,-0.05718983636455377,88
+Taper tantrum 2013,jkse,gjr_n,-0.07814826526867424,88
+Taper tantrum 2013,jkse,gjr_t,-0.080580431227391,88
+Taper tantrum 2013,jkse,har,0.04143651563984463,88
+Taper tantrum 2013,jkse,lgbm,-0.0005687692238964814,88
+Taper tantrum 2013,sti,hist_21,0.023049320857377875,91
+Taper tantrum 2013,sti,hist_63,0.09407560989731634,91
+Taper tantrum 2013,sti,hist_252,0.23371310503877085,91
+Taper tantrum 2013,sti,ewma,0.0,91
+Taper tantrum 2013,sti,garch_n,-0.054944058412889074,91
+Taper tantrum 2013,sti,garch_t,-0.0536596323358407,91
+Taper tantrum 2013,sti,gjr_n,-0.07153428095840741,91
+Taper tantrum 2013,sti,gjr_t,-0.07356799345441312,91
+Taper tantrum 2013,sti,har,-0.0682408100374734,91
+Taper tantrum 2013,sti,lgbm,-0.053398771970881054,91
+Taper tantrum 2013,klci,hist_21,0.27195365527532567,89
+Taper tantrum 2013,klci,hist_63,-0.015707303772184877,89
+Taper tantrum 2013,klci,hist_252,-0.06281315781715846,89
+Taper tantrum 2013,klci,ewma,0.0,89
+Taper tantrum 2013,klci,garch_n,-0.019185755302527863,89
+Taper tantrum 2013,klci,garch_t,-0.022513546553533548,89
+Taper tantrum 2013,klci,gjr_n,-0.03855265735184554,89
+Taper tantrum 2013,klci,gjr_t,-0.03840179413428402,89
+Taper tantrum 2013,klci,har,-0.000620664825996764,89
+Taper tantrum 2013,klci,lgbm,-0.011092235408292517,89
+Taper tantrum 2013,set,hist_21,0.1255567933418522,90
+Taper tantrum 2013,set,hist_63,0.014603819055265088,90
+Taper tantrum 2013,set,hist_252,0.8221308637630784,90
+Taper tantrum 2013,set,ewma,0.0,90
+Taper tantrum 2013,set,garch_n,-0.12222518182827802,90
+Taper tantrum 2013,set,garch_t,-0.09506483410714095,90
+Taper tantrum 2013,set,gjr_n,-0.10763735010326059,90
+Taper tantrum 2013,set,gjr_t,-0.10129777101393689,90
+Taper tantrum 2013,set,har,-0.11909141859818595,90
+Taper tantrum 2013,set,lgbm,-0.056162662294180876,90
+Taper tantrum 2013,vnindex,hist_21,0.030128190161359036,93
+Taper tantrum 2013,vnindex,hist_63,-0.016992631774596756,93
+Taper tantrum 2013,vnindex,hist_252,0.025969898490903365,93
+Taper tantrum 2013,vnindex,ewma,0.0,93
+Taper tantrum 2013,vnindex,garch_n,0.01471886085613594,93
+Taper tantrum 2013,vnindex,garch_t,0.011508418302820012,93
+Taper tantrum 2013,vnindex,gjr_n,0.01574259634474018,93
+Taper tantrum 2013,vnindex,gjr_t,0.013217453269880775,93
+Taper tantrum 2013,vnindex,har,0.08646381239126644,93
+Taper tantrum 2013,vnindex,lgbm,0.014992606634703698,93
+Yuan devaluation 2015,jkse,hist_21,0.08878107896504162,35
+Yuan devaluation 2015,jkse,hist_63,0.2852951842244691,35
+Yuan devaluation 2015,jkse,hist_252,1.1701683952824782,35
+Yuan devaluation 2015,jkse,ewma,0.0,35
+Yuan devaluation 2015,jkse,garch_n,-0.10404641703459605,35
+Yuan devaluation 2015,jkse,garch_t,-0.0972095715126362,35
+Yuan devaluation 2015,jkse,gjr_n,-0.15161187039261215,35
+Yuan devaluation 2015,jkse,gjr_t,-0.15054122931614922,35
+Yuan devaluation 2015,jkse,har,-0.003766956853039627,35
+Yuan devaluation 2015,jkse,lgbm,-0.15607226641218874,35
+Yuan devaluation 2015,sti,hist_21,0.0867423748443703,35
+Yuan devaluation 2015,sti,hist_63,0.3284486236303983,35
+Yuan devaluation 2015,sti,hist_252,1.2504206465010634,35
+Yuan devaluation 2015,sti,ewma,0.0,35
+Yuan devaluation 2015,sti,garch_n,-0.10224107646239933,35
+Yuan devaluation 2015,sti,garch_t,-0.08376838432691969,35
+Yuan devaluation 2015,sti,gjr_n,-0.15915504639234834,35
+Yuan devaluation 2015,sti,gjr_t,-0.15109387745432734,35
+Yuan devaluation 2015,sti,har,0.0895115887969733,35
+Yuan devaluation 2015,sti,lgbm,-0.11606970947556583,35
+Yuan devaluation 2015,klci,hist_21,-0.011963087371071435,34
+Yuan devaluation 2015,klci,hist_63,0.23967050550281765,34
+Yuan devaluation 2015,klci,hist_252,0.7118761036282963,34
+Yuan devaluation 2015,klci,ewma,0.0,34
+Yuan devaluation 2015,klci,garch_n,-0.005454778903315027,34
+Yuan devaluation 2015,klci,garch_t,-0.00453370884005766,34
+Yuan devaluation 2015,klci,gjr_n,-0.022700168001645427,34
+Yuan devaluation 2015,klci,gjr_t,-0.02158424426820904,34
+Yuan devaluation 2015,klci,har,-0.004540795948758447,34
+Yuan devaluation 2015,klci,lgbm,-0.037713789513571516,34
+Yuan devaluation 2015,set,hist_21,-0.0033625491686715137,36
+Yuan devaluation 2015,set,hist_63,0.24841763104605485,36
+Yuan devaluation 2015,set,hist_252,0.15803084368014586,36
+Yuan devaluation 2015,set,ewma,0.0,36
+Yuan devaluation 2015,set,garch_n,-0.5448203000881993,36
+Yuan devaluation 2015,set,garch_t,-0.3990542394082195,36
+Yuan devaluation 2015,set,gjr_n,-0.6023886069350688,36
+Yuan devaluation 2015,set,gjr_t,-0.4938904212113093,36
+Yuan devaluation 2015,set,har,-0.6466648293088029,36
+Yuan devaluation 2015,set,lgbm,-0.5321010556412298,36
+Yuan devaluation 2015,psei,hist_21,0.2080088036104346,34
+Yuan devaluation 2015,psei,hist_63,-0.7717776912161867,34
+Yuan devaluation 2015,psei,hist_252,-0.5230720740514645,34
+Yuan devaluation 2015,psei,ewma,0.0,34
+Yuan devaluation 2015,psei,garch_n,-0.44914994304427047,34
+Yuan devaluation 2015,psei,garch_t,-0.49633437158588567,34
+Yuan devaluation 2015,psei,gjr_n,-0.8337883630746052,34
+Yuan devaluation 2015,psei,gjr_t,-0.894382946326834,34
+Yuan devaluation 2015,psei,har,-1.1520267329836642,34
+Yuan devaluation 2015,psei,lgbm,-1.2384205149819723,34
+Yuan devaluation 2015,vnindex,hist_21,0.13037287785923324,36
+Yuan devaluation 2015,vnindex,hist_63,0.22706645240840384,36
+Yuan devaluation 2015,vnindex,hist_252,0.22251550587379798,36
+Yuan devaluation 2015,vnindex,ewma,0.0,36
+Yuan devaluation 2015,vnindex,garch_n,-0.30252347171630545,36
+Yuan devaluation 2015,vnindex,garch_t,-0.29590154025311977,36
+Yuan devaluation 2015,vnindex,gjr_n,-0.3175166242535781,36
+Yuan devaluation 2015,vnindex,gjr_t,-0.31743787523609823,36
+Yuan devaluation 2015,vnindex,har,-0.22550801657742925,36
+Yuan devaluation 2015,vnindex,lgbm,-0.35896008642028265,36
+COVID crash 2020,jkse,hist_21,0.015808492741052227,49
+COVID crash 2020,jkse,hist_63,1.7734189353134893,49
+COVID crash 2020,jkse,hist_252,4.924463383682451,49
+COVID crash 2020,jkse,ewma,0.0,49
+COVID crash 2020,jkse,garch_n,-0.659230107277085,49
+COVID crash 2020,jkse,garch_t,-0.5973264684168305,49
+COVID crash 2020,jkse,gjr_n,-0.8377863542405839,49
+COVID crash 2020,jkse,gjr_t,-0.832067490103074,49
+COVID crash 2020,jkse,har,-0.515956477059885,49
+COVID crash 2020,jkse,lgbm,-0.805837432285089,49
+COVID crash 2020,sti,hist_21,-0.06749456113258656,50
+COVID crash 2020,sti,hist_63,1.8436001236850599,50
+COVID crash 2020,sti,hist_252,5.514974202080289,50
+COVID crash 2020,sti,ewma,0.0,50
+COVID crash 2020,sti,garch_n,-0.3527247830000526,50
+COVID crash 2020,sti,garch_t,-0.25807912632162733,50
+COVID crash 2020,sti,gjr_n,-0.6357048047058287,50
+COVID crash 2020,sti,gjr_t,-0.5570720318886417,50
+COVID crash 2020,sti,har,-0.5977032644492333,50
+COVID crash 2020,sti,lgbm,-0.8570784102096445,50
+COVID crash 2020,klci,hist_21,0.050704390864591886,51
+COVID crash 2020,klci,hist_63,1.0401938004235847,51
+COVID crash 2020,klci,hist_252,4.6361228244506565,51
+COVID crash 2020,klci,ewma,0.0,51
+COVID crash 2020,klci,garch_n,-0.2855983745950592,51
+COVID crash 2020,klci,garch_t,-0.3068859501314458,51
+COVID crash 2020,klci,gjr_n,-0.47429937285421797,51
+COVID crash 2020,klci,gjr_t,-0.46854179859625855,51
+COVID crash 2020,klci,har,-0.33848962484424483,51
+COVID crash 2020,klci,lgbm,-0.6043006248095191,51
+COVID crash 2020,set,hist_21,-0.16568372393410602,50
+COVID crash 2020,set,hist_63,1.586530375419387,50
+COVID crash 2020,set,hist_252,7.28224446372829,50
+COVID crash 2020,set,ewma,0.0,50
+COVID crash 2020,set,garch_n,-0.5215249190192424,50
+COVID crash 2020,set,garch_t,-0.40508446947642707,50
+COVID crash 2020,set,gjr_n,-0.8028555596357894,50
+COVID crash 2020,set,gjr_t,-0.6306761085319126,50
+COVID crash 2020,set,har,-0.3980237346987314,50
+COVID crash 2020,set,lgbm,-0.5450113063179591,50
+COVID crash 2020,psei,hist_21,0.027764402423328782,47
+COVID crash 2020,psei,hist_63,1.4628492236072157,47
+COVID crash 2020,psei,hist_252,5.527956752952621,47
+COVID crash 2020,psei,ewma,0.0,47
+COVID crash 2020,psei,garch_n,-0.11825094070507891,47
+COVID crash 2020,psei,garch_t,-0.1230540589761615,47
+COVID crash 2020,psei,gjr_n,-0.564221030052038,47
+COVID crash 2020,psei,gjr_t,-0.5013441326130685,47
+COVID crash 2020,psei,har,-0.12882238742082652,47
+COVID crash 2020,psei,lgbm,-0.23457699994291836,47
+COVID crash 2020,vnindex,hist_21,0.08117293110445001,49
+COVID crash 2020,vnindex,hist_63,0.7894360363469222,49
+COVID crash 2020,vnindex,hist_252,3.3538124327535463,49
+COVID crash 2020,vnindex,ewma,0.0,49
+COVID crash 2020,vnindex,garch_n,-0.18231887041857764,49
+COVID crash 2020,vnindex,garch_t,-0.16897102120841723,49
+COVID crash 2020,vnindex,gjr_n,-0.23202251267057505,49
+COVID crash 2020,vnindex,gjr_t,-0.23770081063353388,49
+COVID crash 2020,vnindex,har,-0.34217656943641206,49
+COVID crash 2020,vnindex,lgbm,-0.350964573719172,49
+US tariff shock 2025,jkse,hist_21,0.14151592826079096,16
+US tariff shock 2025,jkse,hist_63,-0.2833911822947872,16
+US tariff shock 2025,jkse,hist_252,-0.655652676740142,16
+US tariff shock 2025,jkse,ewma,0.0,16
+US tariff shock 2025,jkse,garch_n,-0.03666471403758287,16
+US tariff shock 2025,jkse,garch_t,-0.015300667396724421,16
+US tariff shock 2025,jkse,gjr_n,-0.022675231091008108,16
+US tariff shock 2025,jkse,gjr_t,0.011581529860971607,16
+US tariff shock 2025,jkse,har,0.006668502440482449,16
+US tariff shock 2025,jkse,lgbm,-0.3853775580767387,16
+US tariff shock 2025,sti,hist_21,-1.3712501522511644,20
+US tariff shock 2025,sti,hist_63,-0.658767626174825,20
+US tariff shock 2025,sti,hist_252,-1.4464469254835723,20
+US tariff shock 2025,sti,ewma,0.0,20
+US tariff shock 2025,sti,garch_n,-2.215871055936228,20
+US tariff shock 2025,sti,garch_t,-2.095083710635107,20
+US tariff shock 2025,sti,gjr_n,-2.6375507690949203,20
+US tariff shock 2025,sti,gjr_t,-2.541100220948893,20
+US tariff shock 2025,sti,har,-6.222985036338823,20
+US tariff shock 2025,sti,lgbm,-5.818147745961531,20
+US tariff shock 2025,klci,hist_21,-0.13530770712312457,21
+US tariff shock 2025,klci,hist_63,0.6297179024355426,21
+US tariff shock 2025,klci,hist_252,1.5342282699747924,21
+US tariff shock 2025,klci,ewma,0.0,21
+US tariff shock 2025,klci,garch_n,-0.17051175937054985,21
+US tariff shock 2025,klci,garch_t,-0.1572988182385,21
+US tariff shock 2025,klci,gjr_n,-0.28365430647293355,21
+US tariff shock 2025,klci,gjr_t,-0.253479130639497,21
+US tariff shock 2025,klci,har,-0.16693693041098623,21
+US tariff shock 2025,klci,lgbm,-0.4192140636899637,21
+US tariff shock 2025,set,hist_21,-0.04083698672315972,18
+US tariff shock 2025,set,hist_63,-0.11188685830271972,18
+US tariff shock 2025,set,hist_252,0.9327102320757943,18
+US tariff shock 2025,set,ewma,0.0,18
+US tariff shock 2025,set,garch_n,0.06337169244730312,18
+US tariff shock 2025,set,garch_t,0.08522415501112768,18
+US tariff shock 2025,set,gjr_n,-0.03354319900277414,18
+US tariff shock 2025,set,gjr_t,-0.005618217068333209,18
+US tariff shock 2025,set,har,-0.20402631606952681,18
+US tariff shock 2025,set,lgbm,-0.2600943296038185,18
+US tariff shock 2025,psei,hist_21,0.09518288301261268,18
+US tariff shock 2025,psei,hist_63,-0.28538645732669865,18
+US tariff shock 2025,psei,hist_252,-0.2764129595668323,18
+US tariff shock 2025,psei,ewma,0.0,18
+US tariff shock 2025,psei,garch_n,0.07690220367877654,18
+US tariff shock 2025,psei,garch_t,0.07361834147404744,18
+US tariff shock 2025,psei,gjr_n,0.0404952521768962,18
+US tariff shock 2025,psei,gjr_t,0.027993016627903877,18
+US tariff shock 2025,psei,har,0.01528723940139054,18
+US tariff shock 2025,psei,lgbm,-0.0600083211958764,18
+US tariff shock 2025,vnindex,hist_21,0.12160352703137534,19
+US tariff shock 2025,vnindex,hist_63,0.6203787598596779,19
+US tariff shock 2025,vnindex,hist_252,-1.4926815772235162,19
+US tariff shock 2025,vnindex,ewma,0.0,19
+US tariff shock 2025,vnindex,garch_n,-3.384793572047177,19
+US tariff shock 2025,vnindex,garch_t,-3.1429054503499128,19
+US tariff shock 2025,vnindex,gjr_n,-3.586769482075116,19
+US tariff shock 2025,vnindex,gjr_t,-3.3832206323107323,19
+US tariff shock 2025,vnindex,har,-3.99962851634816,19
+US tariff shock 2025,vnindex,lgbm,-4.061246862074802,19
+Jakarta sell-off 2026,jkse,hist_21,0.0016123143581427968,189
+Jakarta sell-off 2026,jkse,hist_63,0.19356538159341063,189
+Jakarta sell-off 2026,jkse,hist_252,-0.5611771686682916,189
+Jakarta sell-off 2026,jkse,ewma,0.0,189
+Jakarta sell-off 2026,jkse,garch_n,-0.34896071893191927,189
+Jakarta sell-off 2026,jkse,garch_t,-0.325823871293788,189
+Jakarta sell-off 2026,jkse,gjr_n,-0.4771666323346162,189
+Jakarta sell-off 2026,jkse,gjr_t,-0.46964644016942714,189
+Jakarta sell-off 2026,jkse,har,-0.8386755186311259,189
+Jakarta sell-off 2026,jkse,lgbm,-0.6619586635292114,189
+Jakarta sell-off 2026,sti,hist_21,0.02554282391799978,199
+Jakarta sell-off 2026,sti,hist_63,0.001806583263311623,199
+Jakarta sell-off 2026,sti,hist_252,-0.14669628641344667,199
+Jakarta sell-off 2026,sti,ewma,0.0,199
+Jakarta sell-off 2026,sti,garch_n,-0.06370637843992277,199
+Jakarta sell-off 2026,sti,garch_t,-0.06063623891846337,199
+Jakarta sell-off 2026,sti,gjr_n,-0.06202872060771902,199
+Jakarta sell-off 2026,sti,gjr_t,-0.05689087744992971,199
+Jakarta sell-off 2026,sti,har,-0.08253150397200715,199
+Jakarta sell-off 2026,sti,lgbm,-0.06497627860882549,199
+Jakarta sell-off 2026,klci,hist_21,0.03456765687213692,193
+Jakarta sell-off 2026,klci,hist_63,0.01969690288603365,193
+Jakarta sell-off 2026,klci,hist_252,-0.1005507272127164,193
+Jakarta sell-off 2026,klci,ewma,0.0,193
+Jakarta sell-off 2026,klci,garch_n,-0.021800970287125354,193
+Jakarta sell-off 2026,klci,garch_t,-0.025033793206622468,193
+Jakarta sell-off 2026,klci,gjr_n,-0.01144059488719984,193
+Jakarta sell-off 2026,klci,gjr_t,-0.017080070896329236,193
+Jakarta sell-off 2026,klci,har,-0.04630131856863917,193
+Jakarta sell-off 2026,klci,lgbm,-0.051250853220827564,193
+Jakarta sell-off 2026,set,hist_21,-0.0063133000381832005,191
+Jakarta sell-off 2026,set,hist_63,0.08207086717631773,191
+Jakarta sell-off 2026,set,hist_252,0.024889645754948564,191
+Jakarta sell-off 2026,set,ewma,0.0,191
+Jakarta sell-off 2026,set,garch_n,-0.028091812889703416,191
+Jakarta sell-off 2026,set,garch_t,-0.02214194542132386,191
+Jakarta sell-off 2026,set,gjr_n,0.04562411973452729,191
+Jakarta sell-off 2026,set,gjr_t,0.0466526931852278,191
+Jakarta sell-off 2026,set,har,-0.03358908096449165,191
+Jakarta sell-off 2026,set,lgbm,-0.04484675906228475,191
+Jakarta sell-off 2026,psei,hist_21,0.05711623677813149,195
+Jakarta sell-off 2026,psei,hist_63,-0.02032549197691269,195
+Jakarta sell-off 2026,psei,hist_252,-0.051871828179098856,195
+Jakarta sell-off 2026,psei,ewma,0.0,195
+Jakarta sell-off 2026,psei,garch_n,-0.0654916627932729,195
+Jakarta sell-off 2026,psei,garch_t,-0.06289927287460317,195
+Jakarta sell-off 2026,psei,gjr_n,-0.07339435448634246,195
+Jakarta sell-off 2026,psei,gjr_t,-0.07611461892109173,195
+Jakarta sell-off 2026,psei,har,-0.09835599113150462,195
+Jakarta sell-off 2026,psei,lgbm,-0.13247247540301244,195
+Jakarta sell-off 2026,vnindex,hist_21,0.040280448723280404,195
+Jakarta sell-off 2026,vnindex,hist_63,0.06424822142011566,195
+Jakarta sell-off 2026,vnindex,hist_252,-0.05136003222320662,195
+Jakarta sell-off 2026,vnindex,ewma,0.0,195
+Jakarta sell-off 2026,vnindex,garch_n,-0.06192653998601649,195
+Jakarta sell-off 2026,vnindex,garch_t,-0.05119643989155076,195
+Jakarta sell-off 2026,vnindex,gjr_n,-0.08313992977479234,195
+Jakarta sell-off 2026,vnindex,gjr_t,-0.07754207091859078,195
+Jakarta sell-off 2026,vnindex,har,-0.037514887991887846,195
+Jakarta sell-off 2026,vnindex,lgbm,-0.12553710147811747,195
