@@ -1,0 +1,7 @@
+# Used by `streamlit run app/streamlit_app.py` from the project folder, and by
+# Streamlit Community Cloud. The app's chart colours are chosen for a light page.
+[theme]
+base = "light"
+
+[browser]
+gatherUsageStats = false

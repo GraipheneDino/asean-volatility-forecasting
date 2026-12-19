@@ -367,6 +367,8 @@ def main() -> None:
     fig_var()
     print(summ.round(4).to_string())
     print("wrote results/*.csv, results/tables.md and figures/04-07")
+    from . import app_export  # imported here: app_export itself imports this module
+    app_export.main()
 
 
 if __name__ == "__main__":
