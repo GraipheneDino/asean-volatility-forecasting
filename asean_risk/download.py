@@ -8,14 +8,14 @@
 
 import argparse
 
-from .data import DEFAULT_START, DataUnavailable, load_market
+from .data import DataUnavailable, load_market
 from .markets import MARKETS
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Download and clean ASEAN index data.")
     parser.add_argument("markets", nargs="*", default=list(MARKETS), help=f"any of: {', '.join(MARKETS)}")
-    parser.add_argument("--start", default=DEFAULT_START, help=f"first date, default {DEFAULT_START}")
+    parser.add_argument("--start", default=None, help="first date (default: each market's study start)")
     parser.add_argument("--refresh", action="store_true", help="download again even if cached")
     args = parser.parse_args()
 

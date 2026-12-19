@@ -24,7 +24,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .markets import MARKETS, Market, get_market
+from .markets import STUDY_MARKETS, Market, get_market
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw"
@@ -237,7 +237,7 @@ def manual_files(key: str) -> list[Path]:
 
 def load_market(
     key: str,
-    start: str = DEFAULT_START,
+    start: str | None = None,
     end: str | None = None,
     refresh: bool = False,
     verbose: bool = False,
@@ -245,9 +245,11 @@ def load_market(
     """Return clean daily data for one market, indexed by date.
 
     Columns: open, high, low, close, volume, log_return.
+    `start` defaults to the market's study start date (see markets.py).
     The clean result is also saved to data/processed/<key>.csv.
     """
     market = get_market(key)
+    start = start or market.start
     manual = manual_files(market.key)
     cached = RAW_DIR / f"{market.key}.csv"
 
@@ -290,7 +292,7 @@ def load_returns(keys: list[str] | None = None, **kwargs) -> pd.DataFrame:
     Markets have different holidays, so a date where one market was closed is
     NaN in that column. Markets that cannot be loaded are skipped with a note.
     """
-    keys = keys or list(MARKETS)
+    keys = keys or STUDY_MARKETS
     columns = {}
     for key in keys:
         try:
